@@ -18,7 +18,7 @@ lake build
 The build compiles all definitions and checks all proofs, including the
 `native_decide` verification of the Kharaghani TT(36) sequences.
 
-Toolchain: `leanprover/lean4:v4.28.0`, Mathlib `v4.28.0`.
+Toolchain: `leanprover/lean4:v4.35.0-rc1`, Mathlib `v4.35.0-rc1`.
 
 ## Proof status
 
